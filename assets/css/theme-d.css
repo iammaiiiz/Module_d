@@ -1,0 +1,14 @@
+#slide:has(.theme-d) figure{
+    width: 85%;
+    height: 85%;
+    rotate: var(--deg);
+    border: 3px solid white;
+    border-radius: 5px;
+    transform: translateX(calc(var(--direct) * 200%));
+    transition: .3s;
+    animation: center .3s ease-in-out forwards;
+    figcaption{
+        width: 100%;
+        border-radius: 0;
+    }
+}

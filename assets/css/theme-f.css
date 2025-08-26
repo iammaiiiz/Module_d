@@ -1,0 +1,23 @@
+#slide:has(.theme-f) {
+    perspective: 1000px;
+    figure{
+        backface-visibility: hidden;
+        transform: translateZ(calc(var(--halfWidth) * -1)) rotateY(calc(var(--direct) * -.25turn)) translateZ(calc(var(--halfWidth)));
+        transition: 1s linear;
+        animation: scale 1s 1s linear forwards; 
+        &:first-child{
+            animation-delay: var(--duration);
+        }
+        &.active{
+            animation-iteration-count: infinite;
+        }
+    }
+}
+@keyframes scale {
+    from,to{
+        scale: 1;
+    }
+    50%{
+        scale: .8;
+    }
+}

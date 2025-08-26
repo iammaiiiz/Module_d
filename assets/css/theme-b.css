@@ -1,0 +1,11 @@
+#slide:has(.theme-b) figure{
+    transform: translateX(calc(var(--direct) * 100%));
+    transition: .3s;
+    figcaption{
+        transform: translate(-100% , 0);
+        animation: center .3s ease-in-out forwards calc(1.3s);
+    }
+}
+@keyframes center {
+    to{transform: translate(0,0);}
+}

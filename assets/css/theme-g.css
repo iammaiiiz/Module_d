@@ -1,0 +1,15 @@
+#slide:has(.theme-g) {
+    perspective: 1000px;
+    figure{
+        backface-visibility: hidden;
+        transform: translateZ(calc(var(--halfWidth) + 3rem)) rotateY(calc(var(--direct) * .25turn)) translateZ(calc(var(--halfWidth) * -1 - 3rem));
+        transition: 1s linear;
+        animation: scale 1s 1s linear forwards; 
+        &:first-child{
+            animation-delay: var(--duration);
+        }
+        &.active{
+            animation-iteration-count: infinite;
+        }
+    }
+}

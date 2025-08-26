@@ -1,0 +1,3 @@
+#slide:has(.theme-a) figure{
+    transform: translateX(calc(var(--direct) * -100%));
+}

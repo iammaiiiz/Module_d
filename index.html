@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Photos Slideshow</title>
+    <link rel="stylesheet" href="./assets/css/layout.css">
+    <link rel="stylesheet" href="./assets/css/theme-a.css">
+    <link rel="stylesheet" href="./assets/css/theme-b.css">
+    <link rel="stylesheet" href="./assets/css/theme-c.css">
+    <link rel="stylesheet" href="./assets/css/theme-d.css">
+    <link rel="stylesheet" href="./assets/css/theme-e.css">
+    <link rel="stylesheet" href="./assets/css/theme-f.css">
+    <link rel="stylesheet" href="./assets/css/theme-g.css">
+    <link rel="stylesheet" href="./assets/css/theme-h.css">
+</head>
+<body>
+    <header><h1>Photos Slideshow</h1></header>
+    <main>
+        <div id="dropFile">
+            <h3>Drop photo here</h3>
+            <h5>Or</h5>
+            <label><input type="file" id="selectFile">Select photo here</label>
+        </div>
+        <div id="preview">
+            
+        </div>
+        <div id="slide">
+        </div>
+        <div id="configuration">
+            <label id="setting"><input type="checkbox" name="cb"> <h2>Configuration</h2></label>
+            <div class="setting">
+                <h3>Switching operating</h3>
+                <div class="optionModes">
+                    <label><input type="radio" name="mode"> Manual control</label>
+                    <label><input type="radio" name="mode"> Autoplay</label>
+                    <label><input type="radio" name="mode"> Random playback</label>
+                </div>
+                <h3>Switching theme</h3>
+                <div class="optionThemes">
+                    <label><input type="radio" name="theme">Theme A</label>
+                    <label><input type="radio" name="theme">Theme B</label>
+                    <label><input type="radio" name="theme">Theme C</label>
+                    <label><input type="radio" name="theme">Theme D</label>
+                    <label><input type="radio" name="theme">Theme E</label>
+                    <label><input type="radio" name="theme">Theme F</label>
+                    <label><input type="radio" name="theme">Theme G</label>
+                    <label><input type="radio" name="theme">Theme H</label>
+                </div>
+                <h3>Ordering photos</h3>
+                <div id="order">
+                </div>
+                <h3>Display time</h3>
+                <label class="time"><input type="number" id="duration" min="0" value="2"> Seconds</label>
+            </div>
+            <div class="btns">
+                <div class="row">
+                    <button type="button">Fullscreen</button>
+                    <button type="button">Sample photos</button>
+                </div>
+                <div class="row">
+                    <label><input type="file" id="import">Import JSON</label> 
+                    <button type="button">Export JSON</button>
+                    <button type="button">Reset</button>
+                </div>
+            </div>
+        </div>
+    </main>
+    <dialog>
+        <form action="" method="dialog">
+            <h1>Command bar</h1>
+            <div>Change to manual control mode</div>
+            <div>Change to auto-playing mode</div>
+            <div>Change to random playing mode</div>
+            <div>Switch to theme A</div>
+            <div>Switch to theme B</div>
+            <div>Switch to theme C</div>
+            <div>Switch to theme D</div>
+            <div>Switch to theme E</div>
+            <div>Switch to theme F</div>
+            <div>Switch to theme G</div>
+            <div>Switch to theme H</div>
+
+        </form>
+    </dialog>
+    <script src="./assets/js/app.js" defer></script>
+</body>
+</html>

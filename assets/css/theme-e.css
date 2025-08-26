@@ -1,0 +1,27 @@
+#slide:has(.theme-e) figure{
+    perspective: 1000px;
+    z-index: var(--zIndex);
+    &.active{
+        .img:nth-child(1){
+            transform-origin: left;
+            animation: open-left 1s forwards;
+        }
+        .img:nth-child(2){
+            transform-origin: right;
+            animation: open-right 1s forwards;
+        }
+    }
+    figcaption{
+        display: none;
+    }
+}
+@keyframes open-left {
+    to{
+        transform: rotateY(-.25turn);
+    }
+}
+@keyframes open-right {
+    to{
+        transform: rotateY(.25turn);
+    }
+}

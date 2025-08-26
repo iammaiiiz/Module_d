@@ -1,0 +1,8 @@
+#slide:has(.theme-c) figure{
+    transform: translateY(calc(var(--direct) * -100%));
+    transition: .3s;
+    span{
+        transform: translate(0 , 200%);
+        animation: center .3s ease-in-out forwards calc(1s + (.3s * var(--index)));
+    }
+}
